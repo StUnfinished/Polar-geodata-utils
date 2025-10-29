@@ -1,3 +1,4 @@
+# 读取单点定位数据计算每小时漂移速度、漂移方向，并绘图
 import pandas as pd
 import numpy as np
 from pyproj import Transformer
@@ -70,7 +71,6 @@ fig.legend(loc='upper left', bbox_to_anchor=(0.1,0.9))
 
 # 显示图形
 plt.show()
-
 
 # 打印结果
 print(data)
